@@ -1,0 +1,1 @@
+This repository contains the code and data associated with the published paper "Robust satisficing single machine scheduling with family setup times and release dates" (DOI: 10.1016/j.ejor.2026.11.024).
